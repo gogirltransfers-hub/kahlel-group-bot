@@ -40,7 +40,7 @@ ALL_CAL_TEXT = f"""Or hop on a quick call with Leon here:
 4️⃣ 📺 LED Screens: {CAL_LINKS['Vivid Graphix']}"""
 
 IMAGE_AI = "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600"
-IMAGE_FLIX = "https://www.kahlelflix.com/photos/Drive.png?469"
+IMAGE_FLIX = "https://kahlelflix.com/otherImages/Goat.jpg"
 IMAGE_TRAVEL = "https://a.kwikweb.co.za/afrikatourstr/otherImages/images1.jpg"
 IMAGE_LED = "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600"
 
